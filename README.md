@@ -4,7 +4,7 @@ The goal of this repo is to configure automatically my laptop, raspberry pi and 
 
 ## Getting started
 
-1. Install Ansible & make
+1. Install Ansible & Make
 
 ```bash
 sudo apt install ansible make -y
@@ -14,7 +14,7 @@ sudo apt install ansible make -y
 
 3. Change directory to the subdirectory of the target machine
 
-4. Run Playbook using make
+4. Run the playbook using Make
 
 ```bash
 make
