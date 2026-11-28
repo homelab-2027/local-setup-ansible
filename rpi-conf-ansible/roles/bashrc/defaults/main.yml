@@ -1,0 +1,5 @@
+bashrc_aliases:
+  - line: "source <(kubectl completion bash)"
+  - line: "alias k='kubectl'"
+  - line: "complete -F __start_kubectl k"
+  - line: "alias refresh='source ~/.bashrc && hash -r && clear'"

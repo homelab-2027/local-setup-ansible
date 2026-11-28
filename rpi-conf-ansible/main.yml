@@ -1,0 +1,11 @@
+---
+- name: Set up server
+  hosts: local
+  gather_facts: false
+  become: true
+  roles:
+    - apt
+    - snap
+    - bashrc
+    - k0s
+    - ufw
