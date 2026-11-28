@@ -1,4 +1,4 @@
-## wsl-conf-ansible
+## Local setup via Ansible
 
 The goal of this repo is to configure automatically my laptop, raspberry pi and wsl VM using ansible
 
